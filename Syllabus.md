@@ -1,4 +1,4 @@
-# ## # Signals, Calls, and Marches
+# Signals, Calls, and Marches
 
 ### NYU Tisch School of the Arts: Interactive Telecommunications Program
 
